@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+   background-image: linear-gradient(rgba(161, 189, 186, 0.8), rgba(207, 243, 239, 0.8)),url('assests 1/assests/HeaderBack.png');
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-attachment: fixed;
+    background-position: center;
+    top:0;
+    left:0;
+    right:0;
+    margin:none;
+    display:flex;
+    justify-content: space-between;
+    height:400px;
+}
+header .header-left .header-text{
+    padding: 70px;
+}
+header .header-left .header-text p{
+    font-size: 50px;
+    font-weight: bold;
+    line-height: 1;
+    font-family: sans-serif;
+}
+header .header-text .word1{
+    color: rgb(68, 132, 87);
+}
+header .header-text .word4{
+    color: rgba(70, 120, 137, 0.815);
+}
+header .logo{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    padding-top: 15px;
+    padding-left: 30px;
+}
+header .header-left .logo p{
+    display: inline-block;
+    font-size: 10px;
+    padding-left: 35px;
+    text-align: center;
+    font-weight: bold;
+}
+header .logo img{
+    height: 40px;
+    width: auto;
+    padding-left: 20px;
+    padding-top: 5px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    border-right: 1px solid black;
+    padding: 5px;
+}
+header .header-right img{
+    height: 450px;
+    width: auto;
+
+}
+main{
+    padding: 30px;
+     font-family: sans-serif;
+    font-size: 17px;
+    line-height: 1.2;
+    font-weight:500;
+}
+html {
+  scroll-behavior: smooth;
+}
+footer{
+    padding: 10px;
+}
+footer p{
+    margin-top: 20px;
+   padding-bottom: 10px;
+    text-align: center;
+    color: rgba(70, 120, 137, 0.815);
+}
+footer .supportedby{
+    display:flex;
+    justify-content: center;
+}
+footer .partners{
+    display:flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+footer img {
+    width: auto;
+    height: 40px;
+    display: block;
+    margin:none;
+    padding: 40px;
+    padding-top:0;
+    padding-bottom:0px;
+    border-right: 1px solid black;
+}
